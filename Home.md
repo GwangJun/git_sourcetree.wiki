@@ -13,3 +13,6 @@ GitHub를 이용한 협업 연습 저장소의 위키
 ### 용어 목록
 용어1
 용어2
+
+#문서 링크
+[미생성된 문서](http://github.com/wizplan/git_test/wiki/미생성된 문서)
